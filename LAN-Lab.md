@@ -3,7 +3,7 @@ Michael Sargent
 NET-150
 LAN Lab
 
-Tech Journal:
+# Tech Journal:
 -begin by accessing the WR Router, then navigate to the GUI and change the Internet type from Automatic to Static.
 -The fill in the IP, Subnet Mask, and Default Gateway fields according to the chart.
 - For the network setting input the IP address and enable the DHCP Server.
