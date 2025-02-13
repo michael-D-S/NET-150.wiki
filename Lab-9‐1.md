@@ -2,7 +2,7 @@ Michael Sargent
 3/21/24
 Lab 9-1
 
-Tech journal
+# Tech Journal:
 1. using the CLI terminal
 - type "enable" and then "config terminal"
 - then enter the ip address and subnet mask of each network along with which router it must go through to get to the network.
