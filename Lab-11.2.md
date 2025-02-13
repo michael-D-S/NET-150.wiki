@@ -3,7 +3,7 @@ NET-150
 4/5/24
 Lab 11-2
 
-Tech Journal:
+# Tech Journal:
 - This lab was a continuation of lab 11.1 where a router was added and configured to allow the VLANs to communicate with one another by Sub-interfaces.
 - To fix router configuration error use following command instruction in CLI of router.
 : config t
